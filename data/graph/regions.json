@@ -1,0 +1,92 @@
+[
+  {
+    "id": "RU-NIZ",
+    "name": {
+      "ru": "Нижегородская область",
+      "en": "Nizhny Novgorod Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-MOW",
+    "name": {
+      "ru": "Москва",
+      "en": "Moscow",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-MOS",
+    "name": {
+      "ru": "Московская область",
+      "en": "Moscow Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-BU",
+    "name": {
+      "ru": "Республика Бурятия",
+      "en": "Republic of Buryatia",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-SMO",
+    "name": {
+      "ru": "Смоленская область",
+      "en": "Smolensk Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-SPE",
+    "name": {
+      "ru": "Санкт-Петербург",
+      "en": "Saint Petersburg",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-SA",
+    "name": {
+      "ru": "Республика Саха (Якутия)",
+      "en": "Sakha Republic (Yakutia)",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-AST",
+    "name": {
+      "ru": "Астраханская область",
+      "en": "Astrakhan Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-VGG",
+    "name": {
+      "ru": "Волгоградская область",
+      "en": "Volgograd Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  },
+  {
+    "id": "RU-PNZ",
+    "name": {
+      "ru": "Пензенская область",
+      "en": "Penza Oblast",
+      "pl": null
+    },
+    "avg_salary_rub": null
+  }
+]

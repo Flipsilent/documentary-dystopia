@@ -1,0 +1,34 @@
+/* Досье: выход из вымысла. Бумага, чистая типографика, источник у каждого факта. */
+.dossier-wrap { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.dossier { width: min(880px, 100%); background: var(--paper); color: var(--paper-ink); box-shadow: 0 30px 80px rgba(0,0,0,0.6); animation: protocol-in 0.6s ease-out both; }
+.dossier__head { background: #1d1d1f; color: var(--light); display: flex; justify-content: space-between; align-items: center; padding: 18px 32px; }
+.dossier__title { font: 700 22px/1 var(--f-head); text-transform: uppercase; letter-spacing: 0.08em; }
+.dossier__chapter { font: 12px/1 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--fog); }
+.dossier__lead { padding: 24px 32px 0; margin: 0; font-size: 17px; }
+.dossier__tabs { display: flex; gap: 0; padding: 20px 32px 0; border-bottom: 1px solid #a9a295; }
+.dossier__tabs button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 18px; font: 600 16px/1 var(--f-head); text-transform: uppercase; letter-spacing: 0.06em; color: #6b665c; }
+.dossier__tabs button.is-on { color: var(--paper-ink); border-bottom-color: var(--red); }
+.dossier section { padding: 24px 32px; border-bottom: 1px solid #b8b1a4; }
+.dossier h2 { font-size: 30px; color: var(--paper-ink); }
+.dossier h3 { font: 700 18px/1.3 var(--f-body); text-transform: none; }
+.dossier h4 { font: 12px/1.4 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: #57534b; margin: 16px 0 6px; }
+.dossier .kicker { color: var(--red); }
+.dossier__parts { margin: 0; padding-left: 18px; }
+.dossier__parts li { margin-bottom: 4px; }
+.dossier__escalation, .dossier__rights { margin-top: 18px; padding: 14px 16px; background: rgba(0,0,0,0.05); border-left: 3px solid var(--red); }
+.dossier__escalation p, .dossier__rights p { margin: 4px 0; }
+.dossier__muted { color: #6b665c; font-size: 14px; }
+.dossier__meta { font: 12px/1.5 var(--f-mono); color: #6b665c; margin: 14px 0 0; }
+.dossier__meta a + a { margin-left: 8px; }
+.dossier__numbers table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.dossier__numbers th { text-align: left; font: 700 18px var(--f-head); padding: 8px 12px 8px 0; width: 90px; vertical-align: top; }
+.dossier__numbers td { padding: 8px 12px 8px 0; border-top: 1px solid #c3bcaf; vertical-align: top; }
+.dossier__numbers td:nth-child(2) { font: 700 20px var(--f-head); white-space: nowrap; }
+.dossier__numbers td:last-child { font: 12px var(--f-mono); }
+.redacted { display: inline-block; background: var(--paper-ink); color: var(--paper-ink); padding: 0 8px; font-size: 14px; user-select: none; }
+.case-card { padding: 16px 0; border-top: 1px solid #c3bcaf; }
+.case-card:first-child { border-top: 0; padding-top: 0; }
+.case-card p { margin: 6px 0; }
+.case-card__verdict { font: 700 22px/1.2 var(--f-head); text-transform: uppercase; color: var(--red); }
+.dossier__foot { padding: 20px 32px 28px; }
+.dossier__foot a { font-weight: 700; margin-right: 16px; }

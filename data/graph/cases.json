@@ -1,0 +1,556 @@
+[
+  {
+    "id": "c-01",
+    "person": "p-am-b",
+    "articles": [
+      "koap-20.3"
+    ],
+    "region": "RU-NIZ",
+    "chapter": 1,
+    "year": 2024,
+    "summary": {
+      "ru": "Сделала с учениками «уголок толерантности» в кабинете к школьному месяцу толерантности; в нём был радужный флаг.",
+      "en": "Set up a 'tolerance corner' in her classroom with students for the school's tolerance month; it included a rainbow flag.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Володарский районный суд Нижегородской области",
+      "date": "2024-11-05",
+      "penalty": {
+        "ru": "штраф 1 000 ₽",
+        "en": "fine of 1,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 1000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-svoboda-tolerance-corner"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-02",
+    "person": "p-el",
+    "articles": [
+      "koap-6.21",
+      "koap-20.3"
+    ],
+    "region": "RU-MOW",
+    "chapter": 1,
+    "year": 2024,
+    "summary": {
+      "ru": "Хранила во «ВКонтакте» с 2014 года картинки с однополыми парами и радужными флагами. 13 протоколов.",
+      "en": "Had kept pictures of same-sex couples and rainbow flags on VKontakte since 2014. 13 charge sheets.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Нагатинский районный суд Москвы",
+      "date": "2024-11-06",
+      "penalty": {
+        "ru": "штрафы на 320 000 ₽",
+        "en": "fines totalling 320,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 320000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2024-11-22-lgbt"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-03",
+    "person": "p-eb",
+    "articles": [
+      "koap-20.3.3"
+    ],
+    "region": "RU-BU",
+    "chapter": 3,
+    "year": 2022,
+    "summary": {
+      "ru": "Беременная учительница 40 минут говорила с семиклассниками о войне: «война — это плохо», украинцев не нужно ненавидеть. Ученица записала разговор.",
+      "en": "A pregnant teacher talked with 7th-graders about the war for 40 minutes: 'war is bad', Ukrainians should not be hated. A pupil recorded it.",
+      "pl": null
+    },
+    "reported_by": {
+      "ru": "мать ученицы",
+      "en": "a pupil's mother",
+      "pl": null
+    },
+    "verdict": {
+      "court": "Баргузинский районный суд Бурятии",
+      "date": null,
+      "penalty": {
+        "ru": "штраф 40 000 ₽",
+        "en": "fine of 40,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 40000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2022-05-17-bagaeva"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-04",
+    "person": "p-ak",
+    "articles": [
+      "koap-20.3.3"
+    ],
+    "region": "RU-SMO",
+    "chapter": 2,
+    "year": 2022,
+    "summary": {
+      "ru": "Аватарка «Нет войне» в соцсети.",
+      "en": "A 'No to war' profile picture on social media.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "суд Смоленской области",
+      "date": null,
+      "penalty": {
+        "ru": "штраф 30 000 ₽",
+        "en": "fine of 30,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 30000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2022-05-14-smolensk"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-05",
+    "person": "p-msk-teacher",
+    "articles": [
+      "koap-20.3.3"
+    ],
+    "region": "RU-MOW",
+    "chapter": 3,
+    "year": 2026,
+    "summary": {
+      "ru": "На уроке по «Судьбе человека» якобы сравнила Великую Отечественную войну и «СВО». Сама это отрицает.",
+      "en": "In a class on 'The Fate of a Man' she allegedly compared WWII and the 'special military operation'. She denies it.",
+      "pl": null
+    },
+    "reported_by": {
+      "ru": "мать ученицы и двое школьников",
+      "en": "a pupil's mother and two pupils",
+      "pl": null
+    },
+    "verdict": {
+      "court": "Тушинский районный суд Москвы",
+      "date": "2026-07-21",
+      "penalty": {
+        "ru": "штраф 40 000 ₽",
+        "en": "fine of 40,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 40000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2026-07-21-school"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-06",
+    "person": "p-im",
+    "articles": [
+      "uk-280.3"
+    ],
+    "region": "RU-NIZ",
+    "chapter": 3,
+    "year": 2023,
+    "summary": {
+      "ru": "Пять антивоенных постов в городском паблике во «ВКонтакте», который, по версии следствия, он администрировал.",
+      "en": "Five anti-war posts in a local VKontakte group that investigators say he ran.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Советский районный суд Нижнего Новгорода",
+      "date": null,
+      "penalty": {
+        "ru": "штраф 250 000 ₽ (прокурор просил 3,5 года колонии)",
+        "en": "fine of 250,000 RUB (prosecutor asked for 3.5 years)",
+        "pl": null
+      },
+      "fine_rub": 250000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2023-12-22-myaskovskiy"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-07",
+    "person": "p-iz",
+    "articles": [
+      "uk-282.3"
+    ],
+    "region": "RU-SPE",
+    "chapter": 4,
+    "year": 2026,
+    "summary": {
+      "ru": "Семь донатов ФБК по 500 ₽ с августа 2021 по февраль 2022 года.",
+      "en": "Seven 500-RUB donations to FBK between August 2021 and February 2022.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Куйбышевский районный суд Петербурга",
+      "date": null,
+      "penalty": {
+        "ru": "3 года условно, конфискация 3 500 ₽",
+        "en": "3 years suspended, 3,500 RUB confiscated",
+        "pl": null
+      },
+      "fine_rub": null,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": 36,
+      "suspended": true,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2026-11-05-zaicev"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-08",
+    "person": "p-ad",
+    "articles": [
+      "uk-282.3"
+    ],
+    "region": "RU-MOW",
+    "chapter": 4,
+    "year": 2026,
+    "summary": {
+      "ru": "Перевёл ФБК 3 500 ₽ летом 2021 года, после признания фонда «экстремистским».",
+      "en": "Sent 3,500 RUB to FBK in summer 2021, after it was labelled 'extremist'.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Зюзинский районный суд Москвы",
+      "date": null,
+      "penalty": {
+        "ru": "3,5 года колонии",
+        "en": "3.5 years in a penal colony",
+        "pl": null
+      },
+      "fine_rub": null,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": 42,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-novaya-2026-05-26-dymov"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-09",
+    "person": "p-yakutsk",
+    "articles": [
+      "uk-282.3"
+    ],
+    "region": "RU-SA",
+    "chapter": 4,
+    "year": 2025,
+    "summary": {
+      "ru": "Один донат ФБК на 1 000 ₽ 5 августа 2021 года после ролика с просьбой о поддержке.",
+      "en": "A single 1,000-RUB donation to FBK on 5 August 2021 after a video asking for support.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Якутский городской суд",
+      "date": "2025-10-31",
+      "penalty": {
+        "ru": "штраф 300 000 ₽",
+        "en": "fine of 300,000 RUB",
+        "pl": null
+      },
+      "fine_rub": 300000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2025-11-25-yakutsk"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-10",
+    "person": "p-noize",
+    "articles": [
+      "koap-19.34"
+    ],
+    "region": "RU-MOW",
+    "chapter": 5,
+    "year": 2023,
+    "summary": {
+      "ru": "Два поста во «ВКонтакте» без плашки «иноагента»: о помощи украинским детям и о перекупщиках билетов.",
+      "en": "Two VKontakte posts without the 'foreign agent' label: about aid to Ukrainian children and about ticket resellers.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Кузьминский районный суд Москвы",
+      "date": null,
+      "penalty": {
+        "ru": "штраф 30 000 ₽ (ч. 4 ст. 19.34)",
+        "en": "fine of 30,000 RUB (Art. 19.34 part 4)",
+        "pl": null
+      },
+      "fine_rub": 30000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2023-06-01-noize"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-11",
+    "person": "p-dolin",
+    "articles": [
+      "uk-330.1"
+    ],
+    "region": "RU-MOW",
+    "chapter": 5,
+    "year": 2026,
+    "summary": {
+      "ru": "Пять постов в телеграм-канале в 2024–2025 годах без плашки «иноагента» после прежних штрафов.",
+      "en": "Five Telegram posts in 2024–2025 without the 'foreign agent' label, after earlier fines.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "мировой суд, участок № 353, Москва",
+      "date": "2026-04-22",
+      "penalty": {
+        "ru": "1 год колонии заочно, запрет администрировать сайты 2 года",
+        "en": "1 year in a penal colony in absentia, 2-year ban on running websites",
+        "pl": null
+      },
+      "fine_rub": null,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": 12,
+      "suspended": false,
+      "in_absentia": true,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2026-04-22-dolin"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-12",
+    "person": "p-ig",
+    "articles": [
+      "uk-207.3"
+    ],
+    "region": "RU-PNZ",
+    "chapter": 3,
+    "year": 2022,
+    "summary": {
+      "ru": "Объясняя восьмиклассникам, почему они не поедут на соревнования в Чехию, сказала антивоенную речь. Школьник записал её на диктофон.",
+      "en": "Explaining to 8th-graders why they could not go to a competition in Czechia, she gave an anti-war speech. A pupil recorded it.",
+      "pl": null
+    },
+    "reported_by": {
+      "ru": "ученик",
+      "en": "a pupil",
+      "pl": null
+    },
+    "verdict": {
+      "court": "Ленинский районный суд Пензы",
+      "date": "2022-08-03",
+      "penalty": {
+        "ru": "5 лет условно, запрет преподавать 3 года",
+        "en": "5 years suspended, 3-year teaching ban",
+        "pl": null
+      },
+      "fine_rub": null,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": 60,
+      "suspended": true,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2022-08-04-gen"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-13",
+    "person": "p-nt",
+    "articles": [
+      "uk-207.3"
+    ],
+    "region": "RU-MOS",
+    "chapter": 3,
+    "year": 2025,
+    "summary": {
+      "ru": "На классном часе «Урок доброты» рассказала о Буче и назвала вторжение нарушением международного права.",
+      "en": "At a 'Lesson of Kindness' class she spoke about Bucha and called the invasion a breach of international law.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Серпуховский городской суд",
+      "date": "2025-06-23",
+      "penalty": {
+        "ru": "7 лет заочно, запрет преподавать 3 года",
+        "en": "7 years in absentia, 3-year teaching ban",
+        "pl": null
+      },
+      "fine_rub": null,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": 84,
+      "suspended": false,
+      "in_absentia": true,
+      "extra": null
+    },
+    "sources": [
+      "src-meduza-2025-06-30-taranushenko"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-14",
+    "person": "p-os",
+    "articles": [
+      "koap-20.3",
+      "koap-6.21"
+    ],
+    "region": "RU-AST",
+    "chapter": 1,
+    "year": 2024,
+    "summary": {
+      "ru": "Радужная картинка, опубликованная во «ВКонтакте» ещё в 2016 году, стала поводом для штрафа по 20.3; позже — второй протокол по 6.21 за сохранённые фото.",
+      "en": "A rainbow picture she had posted on VKontakte back in 2016 led to a fine under 20.3; later a second case under 6.21 for saved photos.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": "Кировский районный суд Астрахани",
+      "date": "2024-05",
+      "penalty": {
+        "ru": "штрафы 1 000 ₽ (20.3) и 100 000 ₽ (6.21 ч. 3)",
+        "en": "fines of 1,000 RUB (20.3) and 100,000 RUB (6.21 part 3)",
+        "pl": null
+      },
+      "fine_rub": 101000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2024-07-02-savich"
+    ],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "id": "c-15",
+    "person": "p-volgograd",
+    "articles": [
+      "koap-6.21"
+    ],
+    "region": "RU-VGG",
+    "chapter": 1,
+    "year": 2023,
+    "summary": {
+      "ru": "Анкета на сайте знакомств.",
+      "en": "A profile on a dating site.",
+      "pl": null
+    },
+    "reported_by": null,
+    "verdict": {
+      "court": null,
+      "date": null,
+      "penalty": {
+        "ru": "штраф 100 000 ₽ (6.21 ч. 3)",
+        "en": "fine of 100,000 RUB (6.21 part 3)",
+        "pl": null
+      },
+      "fine_rub": 100000,
+      "fine_eur": null,
+      "fine_share_salary": null,
+      "prison_months": null,
+      "suspended": false,
+      "in_absentia": false,
+      "extra": null
+    },
+    "sources": [
+      "src-zona-2023-05-24-dating"
+    ],
+    "verified_at": "2026-12-07"
+  }
+]

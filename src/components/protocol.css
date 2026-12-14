@@ -1,0 +1,22 @@
+.protocol {
+  background: var(--paper);
+  color: var(--paper-ink);
+  width: min(720px, 100%);
+  padding: 40px 44px 32px;
+  font: 16px/1.5 var(--f-body);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+  transform: rotate(-0.6deg);
+  animation: protocol-in 0.9s ease-out both;
+}
+@keyframes protocol-in { from { opacity: 0; transform: translateY(24px) rotate(-0.6deg); } }
+.protocol__head { border-bottom: 2px solid var(--paper-ink); padding-bottom: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; gap: 16px; align-items: end; }
+.protocol__title { font: 700 22px/1.15 var(--f-head); text-transform: uppercase; max-width: 70%; }
+.protocol__no { font: 14px var(--f-mono); white-space: nowrap; }
+.protocol__fields { display: grid; grid-template-columns: 200px 1fr; gap: 10px 20px; margin: 0; }
+.protocol__fields dt { font: 12px/1.5 var(--f-mono); text-transform: uppercase; letter-spacing: 0.06em; color: #57534b; }
+.protocol__fields dd { margin: 0; border-bottom: 1px dotted #8a8478; padding-bottom: 6px; }
+.protocol__quote { font-style: italic; }
+.protocol__article { font-weight: 700; color: var(--red); }
+.protocol__sign { display: flex; gap: 16px; align-items: end; margin-top: 28px; font: 13px var(--f-mono); }
+.protocol__line { flex: 1; border-bottom: 1px solid var(--paper-ink); height: 1px; }
+@media (max-width: 600px) { .protocol { padding: 28px 20px; } .protocol__fields { grid-template-columns: 1fr; } }

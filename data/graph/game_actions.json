@@ -1,0 +1,230 @@
+[
+  {
+    "id": "act-S1-03-rainbow-frame",
+    "step": "S1-03",
+    "chapter": 1,
+    "label": {
+      "ru": "Поставить радужную рамку на фото профиля",
+      "en": "Add a rainbow frame to the profile photo",
+      "pl": null
+    },
+    "triggers": [
+      "koap-20.3"
+    ],
+    "based_on": [
+      "c-01"
+    ]
+  },
+  {
+    "id": "act-S1-03-same-sex-search",
+    "step": "S1-03",
+    "chapter": 1,
+    "label": {
+      "ru": "Указать «ищу партнёра своего пола»",
+      "en": "Say you are looking for a same-sex partner",
+      "pl": null
+    },
+    "triggers": [
+      "koap-6.21"
+    ],
+    "based_on": [
+      "c-15"
+    ]
+  },
+  {
+    "id": "act-S1-03-old-photo",
+    "step": "S1-03",
+    "chapter": 1,
+    "trap": true,
+    "label": {
+      "ru": "Импортировать старое фото 2016 года",
+      "en": "Import an old photo from 2016",
+      "pl": null
+    },
+    "triggers": [
+      "koap-20.3"
+    ],
+    "based_on": [
+      "c-14"
+    ]
+  },
+  {
+    "id": "act-S1-07-save-draft",
+    "step": "S1-07",
+    "chapter": 1,
+    "label": {
+      "ru": "Сохранить черновик анкеты",
+      "en": "Save the profile draft",
+      "pl": null
+    },
+    "triggers": [
+      "koap-6.21",
+      "koap-20.3"
+    ],
+    "based_on": [
+      "c-02"
+    ]
+  },
+  {
+    "id": "act-S2-02-like-post",
+    "step": "S2-02",
+    "chapter": 2,
+    "label": {
+      "ru": "Лайкнуть или опубликовать «Нет войне»",
+      "en": "Like or post 'No to war'",
+      "pl": null
+    },
+    "triggers": [
+      "koap-20.3.3"
+    ],
+    "based_on": [
+      "c-04"
+    ]
+  },
+  {
+    "id": "act-S2-old-like",
+    "step": "S2-?",
+    "chapter": 2,
+    "trap": true,
+    "label": {
+      "ru": "Старый лайк 2022 года",
+      "en": "An old like from 2022",
+      "pl": null
+    },
+    "triggers": [
+      "koap-20.3.3"
+    ],
+    "based_on": [],
+    "todo": "найти дело"
+  },
+  {
+    "id": "act-3-lesson-recorded",
+    "step": "C3-01",
+    "chapter": 3,
+    "label": {
+      "ru": "Честно ответить ученикам о войне на уроке",
+      "en": "Answer pupils honestly about the war in class",
+      "pl": null
+    },
+    "triggers": [
+      "koap-20.3.3",
+      "uk-207.3"
+    ],
+    "based_on": [
+      "c-03",
+      "c-05",
+      "c-12",
+      "c-13"
+    ]
+  },
+  {
+    "id": "act-3-repeat",
+    "step": "C3-05",
+    "chapter": 3,
+    "label": {
+      "ru": "Снова высказаться после штрафа",
+      "en": "Speak out again after the fine",
+      "pl": null
+    },
+    "triggers": [
+      "uk-280.3"
+    ],
+    "based_on": [
+      "c-06"
+    ]
+  },
+  {
+    "id": "act-S3-D-donate-fbk",
+    "step": "S3-D",
+    "chapter": 4,
+    "label": {
+      "ru": "Задонатить ФБК",
+      "en": "Donate to FBK",
+      "pl": null
+    },
+    "triggers": [
+      "uk-282.3"
+    ],
+    "based_on": [
+      "c-07",
+      "c-08",
+      "c-09"
+    ]
+  },
+  {
+    "id": "act-4-donate-inoagent",
+    "step": "S3-D",
+    "chapter": 4,
+    "legal": true,
+    "label": {
+      "ru": "Задонатить СМИ-«иноагенту»",
+      "en": "Donate to a 'foreign agent' outlet",
+      "pl": null
+    },
+    "triggers": [],
+    "based_on": [],
+    "legal_sources": [
+      "src-tj-donations"
+    ]
+  },
+  {
+    "id": "act-S3-06-no-label",
+    "step": "S3-06",
+    "chapter": 5,
+    "label": {
+      "ru": "Опубликовать пост без плашки",
+      "en": "Publish a post without the label",
+      "pl": null
+    },
+    "triggers": [
+      "koap-19.34"
+    ],
+    "based_on": [
+      "c-10"
+    ]
+  },
+  {
+    "id": "act-S3-07-no-label-again",
+    "step": "S3-07",
+    "chapter": 5,
+    "label": {
+      "ru": "Снова без плашки после протокола",
+      "en": "Again without the label after a charge sheet",
+      "pl": null
+    },
+    "triggers": [
+      "uk-330.1"
+    ],
+    "based_on": [
+      "c-11"
+    ]
+  },
+  {
+    "id": "act-6-testify",
+    "step": "C6-03",
+    "chapter": 6,
+    "label": {
+      "ru": "Дать показания на друга",
+      "en": "Testify against a friend",
+      "pl": null
+    },
+    "triggers": [],
+    "based_on": [],
+    "todo": "найти дело"
+  },
+  {
+    "id": "act-7-absentia",
+    "step": "C7-03",
+    "chapter": 7,
+    "label": {
+      "ru": "Уехать до приговора (финал «Мост»)",
+      "en": "Leave before the verdict ('Bridge' ending)",
+      "pl": null
+    },
+    "triggers": [],
+    "based_on": [
+      "c-11",
+      "c-13"
+    ]
+  }
+]

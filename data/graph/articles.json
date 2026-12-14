@@ -1,0 +1,1127 @@
+{
+  "meta": {
+    "note_ru": "Россия исключена из Совета Европы 16.03.2022 и перестала быть участницей ЕКПЧ 16.09.2022; ЕСПЧ рассматривает жалобы только на нарушения до этой даты.",
+    "note_en": "Russia was expelled from the Council of Europe on 16 March 2022 and ceased to be a party to the ECHR on 16 September 2022; the Court only hears complaints about events before that date.",
+    "source": "src-coe-echr-exit"
+  },
+  "articles": [
+    {
+      "id": "koap-6.21",
+      "code": "КоАП",
+      "number": "6.21",
+      "title": {
+        "ru": "Пропаганда нетрадиционных сексуальных отношений и (или) предпочтений, смены пола, отказа от деторождения",
+        "en": "'Propaganda' of non-traditional sexual relations, gender change or child-free life",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Штраф за любое публичное упоминание ЛГБТ+ как нормы. В интернете штраф вдвое выше.",
+        "en": "A fine for presenting LGBTQ+ lives as normal in public. Online, the fine doubles.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "базовый состав",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 50000,
+              "max_rub": 100000
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "среди несовершеннолетних",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 100000,
+              "max_rub": 200000
+            }
+          ]
+        },
+        {
+          "part": "3",
+          "gist": "в СМИ или интернете",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 100000,
+              "max_rub": 200000
+            }
+          ]
+        },
+        {
+          "part": "4",
+          "gist": "ч. 2 в СМИ или интернете",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 200000,
+              "max_rub": 400000
+            }
+          ]
+        },
+        {
+          "part": "5-8",
+          "gist": "иностранцы: штраф или арест до 15 суток + выдворение",
+          "sanctions_citizen": []
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 03.11.2026",
+      "chapter": 1,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 14"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ЕСПЧ",
+          "title": "Bayev and Others v. Russia",
+          "date": "2017-06-20",
+          "finding": {
+            "ru": "Запрет «гей-пропаганды» нарушает свободу выражения и запрет дискриминации (ст. 10 и 14 ЕКПЧ).",
+            "en": "The 'gay propaganda' ban violates freedom of expression and the ban on discrimination (Arts. 10 and 14 ECHR).",
+            "pl": null
+          },
+          "source": "src-bayev"
+        }
+      ],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-koap"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "koap-6.21.2",
+      "code": "КоАП",
+      "number": "6.21.2",
+      "title": {
+        "ru": "Распространение среди детей информации о нетрадиционных отношениях или смене пола",
+        "en": "Showing minors information about non-traditional relations or gender change",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Отдельный штраф, если «пропаганда» могла попасть к детям.",
+        "en": "A separate fine if the 'propaganda' could reach children.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "без СМИ и интернета",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 50000,
+              "max_rub": 100000
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "в СМИ или интернете",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 100000,
+              "max_rub": 200000
+            }
+          ]
+        },
+        {
+          "part": "3-4",
+          "gist": "иностранцы: штраф или арест до 15 суток + выдворение",
+          "sanctions_citizen": []
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 03.11.2026",
+      "chapter": 1,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 14"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ЕСПЧ",
+          "title": "Bayev and Others v. Russia",
+          "date": "2017-06-20",
+          "finding": null,
+          "source": "src-bayev"
+        }
+      ],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-koap"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "koap-20.3",
+      "code": "КоАП",
+      "number": "20.3",
+      "title": {
+        "ru": "Пропаганда либо публичное демонстрирование нацистской, экстремистской или иной запрещённой символики",
+        "en": "Public display of Nazi, 'extremist' or other banned symbols",
+        "pl": null
+      },
+      "explain": {
+        "ru": "После признания «ЛГБТ-движения» экстремистским за радужный символ дают штраф или арест до 15 суток.",
+        "en": "Since the 'LGBT movement' was labelled extremist, a rainbow symbol can bring a fine or up to 15 days in jail.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "демонстрирование",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 1000,
+              "max_rub": 2000
+            },
+            {
+              "type": "arrest",
+              "max_days": 15
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 100
+            }
+          ],
+          "extra": "конфискация предмета"
+        },
+        {
+          "part": "2",
+          "gist": "изготовление или продажа",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 1000,
+              "max_rub": 2500
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 100
+            }
+          ],
+          "extra": "конфискация предмета"
+        },
+        {
+          "part": "3",
+          "gist": "иностранцы: выдворение",
+          "sanctions_citizen": []
+        }
+      ],
+      "edition": "ред. 04.08.2026",
+      "chapter": 1,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 14"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ООН, Верховный комиссар по правам человека",
+          "title": "Volker Türk on the 'international LGBT movement' ruling",
+          "date": "2023-11-30",
+          "finding": {
+            "ru": "Призвал отменить законы, дискриминирующие ЛГБТ-людей, и запрет «ЛГБТ-пропаганды».",
+            "en": "Called on Russia to repeal laws discriminating against LGBT people and the 'LGBT propaganda' ban.",
+            "pl": null
+          },
+          "source": "src-un-turk-lgbt"
+        }
+      ],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-koap"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "koap-20.3.3",
+      "code": "КоАП",
+      "number": "20.3.3",
+      "title": {
+        "ru": "Публичные действия, направленные на дискредитацию использования Вооружённых сил РФ",
+        "en": "Public actions 'discrediting' the use of Russia's Armed Forces",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Штраф за антивоенный пост, плакат или даже лайк. Второй раз за год — уже уголовная статья 280.3.",
+        "en": "A fine for an anti-war post, a placard or even a like. A second time within a year is a crime under Art. 280.3.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "базовый состав",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 30000,
+              "max_rub": 50000
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "с призывами к несогласованным акциям или угрозой вреда",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 50000,
+              "max_rub": 100000
+            }
+          ]
+        },
+        {
+          "part": "3",
+          "gist": "иностранцы: штраф 50–100 тыс. + выдворение",
+          "sanctions_citizen": []
+        }
+      ],
+      "edition": "ред. 04.08.2026",
+      "chapter": [
+        2,
+        3
+      ],
+      "escalates_to": {
+        "to": "uk-280.3",
+        "condition": {
+          "ru": "повторно в течение года после административного наказания",
+          "en": "again within a year of an administrative penalty",
+          "pl": null
+        }
+      },
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "МПГПП ст. 19"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-consultant-20.3.3"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-280.3",
+      "code": "УК",
+      "number": "280.3",
+      "title": {
+        "ru": "Публичные действия, направленные на дискредитацию использования Вооружённых сил РФ (повторно)",
+        "en": "Repeated 'discrediting' of the Armed Forces (criminal)",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Уголовное дело за повторную «дискредитацию» в течение года. До 5 лет лишения свободы.",
+        "en": "A criminal case for repeat 'discrediting' within a year. Up to 5 years in prison.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "после админнаказания за аналогичное деяние в течение года",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 100000,
+              "max_rub": 300000
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 36
+            },
+            {
+              "type": "arrest",
+              "min_months": 4,
+              "max_months": 6
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 60
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "из корысти, по найму или с тяжкими последствиями",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 1000000
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 84
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026",
+      "chapter": 3,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "МПГПП ст. 19"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-consultant-280.3"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-207.3",
+      "code": "УК",
+      "number": "207.3",
+      "title": {
+        "ru": "Публичное распространение заведомо ложной информации об использовании Вооружённых сил РФ",
+        "en": "Spreading 'knowingly false information' about the Armed Forces ('fakes')",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Статья о «фейках»: «ложью» считается любая информация, расходящаяся с официальной. До 15 лет.",
+        "en": "The 'fakes' law: anything contradicting official statements can count as 'false'. Up to 15 years.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "базовый состав",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 700000,
+              "max_rub": 1500000
+            },
+            {
+              "type": "corrective_labour",
+              "max_months": 12
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 60
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "группой, из корысти, по мотивам ненависти и др.",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 3000000,
+              "max_rub": 5000000
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": 60,
+              "max_months": 120
+            }
+          ]
+        },
+        {
+          "part": "3",
+          "gist": "с тяжкими последствиями",
+          "sanctions_citizen": [
+            {
+              "type": "prison",
+              "min_months": 120,
+              "max_months": 180
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026",
+      "chapter": 3,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "МПГПП ст. 19"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-282.2",
+      "code": "УК",
+      "number": "282.2",
+      "title": {
+        "ru": "Организация деятельности экстремистской организации или участие в ней",
+        "en": "Organising or taking part in an 'extremist organisation'",
+        "pl": null
+      },
+      "explain": {
+        "ru": "По ней судят за «участие в ЛГБТ-движении» и, например, за связь с ФБК.",
+        "en": "Used to prosecute 'membership' of the 'LGBT movement' or ties to Navalny's FBK.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "организация",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 400000,
+              "max_rub": 800000
+            },
+            {
+              "type": "prison",
+              "min_months": 72,
+              "max_months": 120
+            }
+          ]
+        },
+        {
+          "part": "1.1",
+          "gist": "склонение, вербовка",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 700000
+            },
+            {
+              "type": "forced_labour",
+              "min_months": 24,
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": 48,
+              "max_months": 96
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "участие",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 600000
+            },
+            {
+              "type": "forced_labour",
+              "min_months": 12,
+              "max_months": 48
+            },
+            {
+              "type": "prison",
+              "min_months": 24,
+              "max_months": 72
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026",
+      "chapter": 1,
+      "rights_violated": [
+        "ЕКПЧ ст. 11",
+        "ЕКПЧ ст. 14"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ООН, Верховный комиссар по правам человека",
+          "title": "Volker Türk on the 'international LGBT movement' ruling",
+          "date": "2023-11-30",
+          "finding": null,
+          "source": "src-un-turk-lgbt"
+        }
+      ],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-282.3",
+      "code": "УК",
+      "number": "282.3",
+      "title": {
+        "ru": "Финансирование экстремистской деятельности",
+        "en": "Financing 'extremist activity'",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Донат организации, признанной экстремистской (например, ФБК), даже небольшой и сделанный до запрета, может стать уголовным делом.",
+        "en": "A donation to an organisation labelled extremist (e.g. Navalny's FBK), even a small one, can become a criminal case.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "предоставление или сбор средств",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 700000
+            },
+            {
+              "type": "forced_labour",
+              "min_months": 12,
+              "max_months": 48
+            },
+            {
+              "type": "restriction_of_liberty",
+              "max_months": 12
+            },
+            {
+              "type": "prison",
+              "min_months": 36,
+              "max_months": 96
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "с использованием служебного положения",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 700000
+            },
+            {
+              "type": "forced_labour",
+              "min_months": 24,
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": 60,
+              "max_months": 120
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026",
+      "chapter": 4,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 11"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": {
+        "text": {
+          "ru": "Донат НКО или СМИ со статусом «иноагента» сам по себе не запрещён; публично упоминать донора рискованно (запрет рекламы у иноагентов с 2024 года). Наказывают донаты «экстремистским» и «нежелательным» организациям, причём силовики могут сами решить, кому на самом деле ушли деньги.",
+          "en": "Donating to a 'foreign agent' NGO or outlet is not itself banned, but being publicly thanked is risky. Donations to 'extremist' or 'undesirable' organisations are punished, and the security services may decide for themselves who really got the money.",
+          "pl": null
+        },
+        "sources": [
+          "src-tj-donations",
+          "src-novaya-tyneodin"
+        ]
+      },
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-282.4",
+      "code": "УК",
+      "number": "282.4",
+      "title": {
+        "ru": "Неоднократные пропаганда либо публичное демонстрирование запрещённой символики",
+        "en": "Repeated display of banned symbols (criminal)",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Если за символ уже наказывали по КоАП 20.3, следующий раз — уголовное дело, до 4 лет.",
+        "en": "After a fine under Art. 20.3, the next banned symbol is a crime: up to 4 years.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "повторное демонстрирование",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 600000,
+              "max_rub": 1000000
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 480
+            },
+            {
+              "type": "corrective_labour",
+              "min_months": 12,
+              "max_months": 24
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 48
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 48
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "повторное изготовление или продажа",
+          "sanctions_citizen": "как в ч. 1"
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026",
+      "chapter": 1,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 14"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-205.1",
+      "code": "УК",
+      "number": "205.1",
+      "title": {
+        "ru": "Содействие террористической деятельности (в т. ч. финансирование терроризма)",
+        "en": "Assisting terrorist activity, including 'financing terrorism'",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Донат организации, признанной террористической, может стоить 8–15 лет или пожизненного.",
+        "en": "A donation to an organisation designated 'terrorist' can mean 8 to 15 years or life.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1.1",
+          "gist": "склонение, вербовка, финансирование терроризма",
+          "sanctions_citizen": [
+            {
+              "type": "prison",
+              "min_months": 96,
+              "max_months": 180
+            },
+            {
+              "type": "life"
+            }
+          ],
+          "extra": "± штраф 300–700 тыс."
+        },
+        {
+          "part": "1",
+          "gist": "склонение к иным преступлениям террористической направленности",
+          "sanctions_citizen": [
+            {
+              "type": "prison",
+              "min_months": 84,
+              "max_months": 180
+            }
+          ]
+        },
+        {
+          "part": "2-4",
+          "gist": "квалифицированные составы",
+          "sanctions_citizen": [
+            {
+              "type": "prison",
+              "min_months": 120,
+              "max_months": 240
+            },
+            {
+              "type": "life"
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026",
+      "chapter": 4,
+      "rights_violated": [],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-284.1",
+      "code": "УК",
+      "number": "284.1",
+      "title": {
+        "ru": "Осуществление деятельности «нежелательной» иностранной или международной организации",
+        "en": "Activity of an 'undesirable' foreign organisation",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Репост, работа или донат организации из списка «нежелательных». Донат — уголовное дело сразу, без предварительного штрафа.",
+        "en": "Reposting, working for or donating to an 'undesirable' organisation. Donating is a crime right away, with no prior fine.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "участие (после админнаказания или судимости)",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 300000,
+              "max_rub": 500000
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 360
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 48
+            },
+            {
+              "type": "prison",
+              "min_months": 12,
+              "max_months": 48
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "финансирование",
+          "sanctions_citizen": [
+            {
+              "type": "compulsory_works",
+              "max_hours": 360
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 48
+            },
+            {
+              "type": "prison",
+              "min_months": 12,
+              "max_months": 60
+            }
+          ]
+        },
+        {
+          "part": "3",
+          "gist": "организация",
+          "sanctions_citizen": [
+            {
+              "type": "compulsory_works",
+              "max_hours": 480
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": 24,
+              "max_months": 72
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026; изменения 385-ФЗ (с 13.12.2026) и 188-ФЗ (с 01.03.2027) — перепроверить",
+      "chapter": 4,
+      "rights_violated": [
+        "ЕКПЧ ст. 10",
+        "ЕКПЧ ст. 11"
+      ],
+      "intl_assessment": [],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "koap-19.34",
+      "code": "КоАП",
+      "number": "19.34",
+      "title": {
+        "ru": "Нарушение порядка деятельности иностранного агента",
+        "en": "Breaking the 'foreign agent' rules",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Иноагент обязан ставить плашку на каждый пост, сдавать отчёты и соблюдать запреты. Любое нарушение — штраф, второе — уголовная статья 330.1.",
+        "en": "A 'foreign agent' must put a large label on every post, file reports and obey bans. Any slip is a fine; a second one is a crime under Art. 330.1.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1-8",
+          "gist": "нет в реестре, нет отчётов, нет плашки, нарушение запретов и др.",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": 30000,
+              "max_rub": 50000
+            }
+          ],
+          "extra": "ч. 4: возможна конфискация материалов"
+        },
+        {
+          "part": "9",
+          "gist": "иностранцы: + выдворение",
+          "sanctions_citizen": []
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 03.11.2026",
+      "chapter": 5,
+      "escalates_to": {
+        "to": "uk-330.1",
+        "condition": {
+          "ru": "после административного наказания по 19.34",
+          "en": "after an administrative penalty under 19.34",
+          "pl": null
+        }
+      },
+      "rights_violated": [
+        "ЕКПЧ ст. 11",
+        "ЕКПЧ ст. 10"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ЕСПЧ",
+          "title": "Ecodefence and Others v. Russia",
+          "date": "2022-06-14",
+          "finding": {
+            "ru": "Закон об «иностранных агентах» нарушает свободу объединения (ст. 11 в свете ст. 10 ЕКПЧ): ярлык стигматизирует, требования и санкции несоразмерны.",
+            "en": "The 'foreign agents' law violates freedom of association (Art. 11 read with Art. 10 ECHR): the label stigmatises, the duties and penalties are disproportionate.",
+            "pl": null
+          },
+          "source": "src-ecodefence"
+        }
+      ],
+      "legal_nearby": null,
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-koap"
+      ],
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "uk-330.1",
+      "code": "УК",
+      "number": "330.1",
+      "title": {
+        "ru": "Уклонение от исполнения обязанностей, предусмотренных законодательством об иностранных агентах",
+        "en": "Evading 'foreign agent' duties (criminal)",
+        "pl": null
+      },
+      "explain": {
+        "ru": "Уголовное дело для иноагента после штрафа по 19.34. До 2 лет, а при сборе «военных» сведений — до 5.",
+        "en": "A criminal case for a 'foreign agent' after a fine under 19.34. Up to 2 years, or up to 5 for collecting 'military' information.",
+        "pl": null
+      },
+      "parts": [
+        {
+          "part": "1",
+          "gist": "не подал документы для реестра (после 19.34 ч. 1)",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": null,
+              "max_rub": 300000
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 480
+            },
+            {
+              "type": "corrective_labour",
+              "max_months": 24
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 24
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 24
+            }
+          ]
+        },
+        {
+          "part": "2",
+          "gist": "нарушил порядок деятельности (после 19.34 ч. 2–9)",
+          "sanctions_citizen": "как в ч. 1"
+        },
+        {
+          "part": "3",
+          "gist": "сбор сведений о военной деятельности без регистрации",
+          "sanctions_citizen": [
+            {
+              "type": "fine",
+              "min_rub": null,
+              "max_rub": 300000
+            },
+            {
+              "type": "compulsory_works",
+              "max_hours": 480
+            },
+            {
+              "type": "forced_labour",
+              "max_months": 60
+            },
+            {
+              "type": "prison",
+              "min_months": null,
+              "max_months": 60
+            }
+          ]
+        }
+      ],
+      "edition": "ред. 04.08.2026, действует с 15.08.2026; изменения с 13.12.2026 и 01.03.2027 — перепроверить",
+      "chapter": 5,
+      "rights_violated": [
+        "ЕКПЧ ст. 11",
+        "ЕКПЧ ст. 10"
+      ],
+      "intl_assessment": [
+        {
+          "body": "ЕСПЧ",
+          "title": "Ecodefence and Others v. Russia",
+          "date": "2022-06-14",
+          "finding": null,
+          "source": "src-ecodefence"
+        }
+      ],
+      "legal_nearby": {
+        "text": {
+          "ru": "Читать, цитировать со ссылкой и поддерживать иноагентов законом не запрещено; риски — у самого иноагента.",
+          "en": "Reading or supporting 'foreign agents' is not banned by law; the duties and risks fall on the agent.",
+          "pl": null
+        },
+        "sources": [
+          "src-tj-donations"
+        ],
+        "check": "TODO: подтвердить вторым источником"
+      },
+      "help_links": [
+        {
+          "name": "ОВД-Инфо",
+          "url": "https://ovd.info",
+          "note": "TODO: точная ссылка на страницу помощи"
+        }
+      ],
+      "sources": [
+        "src-kontur-uk-330.1"
+      ],
+      "verified_at": "2026-12-07"
+    }
+  ]
+}

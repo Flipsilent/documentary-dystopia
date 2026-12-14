@@ -1,0 +1,423 @@
+[
+  {
+    "from": "koap-20.3.3",
+    "type": "ESCALATES_TO",
+    "to": "uk-280.3",
+    "attrs": {
+      "condition": {
+        "ru": "повторно в течение года после административного наказания",
+        "en": "again within a year of an administrative penalty",
+        "pl": null
+      }
+    }
+  },
+  {
+    "from": "koap-19.34",
+    "type": "ESCALATES_TO",
+    "to": "uk-330.1",
+    "attrs": {
+      "condition": {
+        "ru": "после административного наказания по 19.34",
+        "en": "after an administrative penalty under 19.34",
+        "pl": null
+      }
+    }
+  },
+  {
+    "from": "koap-20.3",
+    "type": "ESCALATES_TO",
+    "to": "uk-282.4",
+    "attrs": {
+      "condition": {
+        "ru": "повторно после наказания по 20.3",
+        "en": "again after a penalty under 20.3",
+        "pl": null
+      }
+    }
+  },
+  {
+    "from": "p-am-b",
+    "type": "DEFENDANT_IN",
+    "to": "c-01"
+  },
+  {
+    "from": "c-01",
+    "type": "IN_REGION",
+    "to": "RU-NIZ"
+  },
+  {
+    "from": "c-01",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "p-el",
+    "type": "DEFENDANT_IN",
+    "to": "c-02"
+  },
+  {
+    "from": "c-02",
+    "type": "IN_REGION",
+    "to": "RU-MOW"
+  },
+  {
+    "from": "c-02",
+    "type": "CHARGED_UNDER",
+    "to": "koap-6.21"
+  },
+  {
+    "from": "c-02",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "p-eb",
+    "type": "DEFENDANT_IN",
+    "to": "c-03"
+  },
+  {
+    "from": "c-03",
+    "type": "IN_REGION",
+    "to": "RU-BU"
+  },
+  {
+    "from": "c-03",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "p-ak",
+    "type": "DEFENDANT_IN",
+    "to": "c-04"
+  },
+  {
+    "from": "c-04",
+    "type": "IN_REGION",
+    "to": "RU-SMO"
+  },
+  {
+    "from": "c-04",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "p-msk-teacher",
+    "type": "DEFENDANT_IN",
+    "to": "c-05"
+  },
+  {
+    "from": "c-05",
+    "type": "IN_REGION",
+    "to": "RU-MOW"
+  },
+  {
+    "from": "c-05",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "p-im",
+    "type": "DEFENDANT_IN",
+    "to": "c-06"
+  },
+  {
+    "from": "c-06",
+    "type": "IN_REGION",
+    "to": "RU-NIZ"
+  },
+  {
+    "from": "c-06",
+    "type": "CHARGED_UNDER",
+    "to": "uk-280.3"
+  },
+  {
+    "from": "p-iz",
+    "type": "DEFENDANT_IN",
+    "to": "c-07"
+  },
+  {
+    "from": "c-07",
+    "type": "IN_REGION",
+    "to": "RU-SPE"
+  },
+  {
+    "from": "c-07",
+    "type": "CHARGED_UNDER",
+    "to": "uk-282.3"
+  },
+  {
+    "from": "p-ad",
+    "type": "DEFENDANT_IN",
+    "to": "c-08"
+  },
+  {
+    "from": "c-08",
+    "type": "IN_REGION",
+    "to": "RU-MOW"
+  },
+  {
+    "from": "c-08",
+    "type": "CHARGED_UNDER",
+    "to": "uk-282.3"
+  },
+  {
+    "from": "p-yakutsk",
+    "type": "DEFENDANT_IN",
+    "to": "c-09"
+  },
+  {
+    "from": "c-09",
+    "type": "IN_REGION",
+    "to": "RU-SA"
+  },
+  {
+    "from": "c-09",
+    "type": "CHARGED_UNDER",
+    "to": "uk-282.3"
+  },
+  {
+    "from": "p-noize",
+    "type": "DEFENDANT_IN",
+    "to": "c-10"
+  },
+  {
+    "from": "c-10",
+    "type": "IN_REGION",
+    "to": "RU-MOW"
+  },
+  {
+    "from": "c-10",
+    "type": "CHARGED_UNDER",
+    "to": "koap-19.34"
+  },
+  {
+    "from": "p-dolin",
+    "type": "DEFENDANT_IN",
+    "to": "c-11"
+  },
+  {
+    "from": "c-11",
+    "type": "IN_REGION",
+    "to": "RU-MOW"
+  },
+  {
+    "from": "c-11",
+    "type": "CHARGED_UNDER",
+    "to": "uk-330.1"
+  },
+  {
+    "from": "p-ig",
+    "type": "DEFENDANT_IN",
+    "to": "c-12"
+  },
+  {
+    "from": "c-12",
+    "type": "IN_REGION",
+    "to": "RU-PNZ"
+  },
+  {
+    "from": "c-12",
+    "type": "CHARGED_UNDER",
+    "to": "uk-207.3"
+  },
+  {
+    "from": "p-nt",
+    "type": "DEFENDANT_IN",
+    "to": "c-13"
+  },
+  {
+    "from": "c-13",
+    "type": "IN_REGION",
+    "to": "RU-MOS"
+  },
+  {
+    "from": "c-13",
+    "type": "CHARGED_UNDER",
+    "to": "uk-207.3"
+  },
+  {
+    "from": "p-os",
+    "type": "DEFENDANT_IN",
+    "to": "c-14"
+  },
+  {
+    "from": "c-14",
+    "type": "IN_REGION",
+    "to": "RU-AST"
+  },
+  {
+    "from": "c-14",
+    "type": "CHARGED_UNDER",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "c-14",
+    "type": "CHARGED_UNDER",
+    "to": "koap-6.21"
+  },
+  {
+    "from": "p-volgograd",
+    "type": "DEFENDANT_IN",
+    "to": "c-15"
+  },
+  {
+    "from": "c-15",
+    "type": "IN_REGION",
+    "to": "RU-VGG"
+  },
+  {
+    "from": "c-15",
+    "type": "CHARGED_UNDER",
+    "to": "koap-6.21"
+  },
+  {
+    "from": "act-S1-03-rainbow-frame",
+    "type": "TRIGGERS",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "act-S1-03-rainbow-frame",
+    "type": "BASED_ON",
+    "to": "c-01"
+  },
+  {
+    "from": "act-S1-03-same-sex-search",
+    "type": "TRIGGERS",
+    "to": "koap-6.21"
+  },
+  {
+    "from": "act-S1-03-same-sex-search",
+    "type": "BASED_ON",
+    "to": "c-15"
+  },
+  {
+    "from": "act-S1-03-old-photo",
+    "type": "TRIGGERS",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "act-S1-03-old-photo",
+    "type": "BASED_ON",
+    "to": "c-14"
+  },
+  {
+    "from": "act-S1-07-save-draft",
+    "type": "TRIGGERS",
+    "to": "koap-6.21"
+  },
+  {
+    "from": "act-S1-07-save-draft",
+    "type": "TRIGGERS",
+    "to": "koap-20.3"
+  },
+  {
+    "from": "act-S1-07-save-draft",
+    "type": "BASED_ON",
+    "to": "c-02"
+  },
+  {
+    "from": "act-S2-02-like-post",
+    "type": "TRIGGERS",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "act-S2-02-like-post",
+    "type": "BASED_ON",
+    "to": "c-04"
+  },
+  {
+    "from": "act-S2-old-like",
+    "type": "TRIGGERS",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "TRIGGERS",
+    "to": "koap-20.3.3"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "TRIGGERS",
+    "to": "uk-207.3"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "BASED_ON",
+    "to": "c-03"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "BASED_ON",
+    "to": "c-05"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "BASED_ON",
+    "to": "c-12"
+  },
+  {
+    "from": "act-3-lesson-recorded",
+    "type": "BASED_ON",
+    "to": "c-13"
+  },
+  {
+    "from": "act-3-repeat",
+    "type": "TRIGGERS",
+    "to": "uk-280.3"
+  },
+  {
+    "from": "act-3-repeat",
+    "type": "BASED_ON",
+    "to": "c-06"
+  },
+  {
+    "from": "act-S3-D-donate-fbk",
+    "type": "TRIGGERS",
+    "to": "uk-282.3"
+  },
+  {
+    "from": "act-S3-D-donate-fbk",
+    "type": "BASED_ON",
+    "to": "c-07"
+  },
+  {
+    "from": "act-S3-D-donate-fbk",
+    "type": "BASED_ON",
+    "to": "c-08"
+  },
+  {
+    "from": "act-S3-D-donate-fbk",
+    "type": "BASED_ON",
+    "to": "c-09"
+  },
+  {
+    "from": "act-S3-06-no-label",
+    "type": "TRIGGERS",
+    "to": "koap-19.34"
+  },
+  {
+    "from": "act-S3-06-no-label",
+    "type": "BASED_ON",
+    "to": "c-10"
+  },
+  {
+    "from": "act-S3-07-no-label-again",
+    "type": "TRIGGERS",
+    "to": "uk-330.1"
+  },
+  {
+    "from": "act-S3-07-no-label-again",
+    "type": "BASED_ON",
+    "to": "c-11"
+  },
+  {
+    "from": "act-7-absentia",
+    "type": "BASED_ON",
+    "to": "c-11"
+  },
+  {
+    "from": "act-7-absentia",
+    "type": "BASED_ON",
+    "to": "c-13"
+  }
+]
