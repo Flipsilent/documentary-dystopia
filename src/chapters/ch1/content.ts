@@ -100,6 +100,21 @@ export const T = {
     en: 'There is no charge sheet. There is a profile that does not contain you.',
   },
   toDossier: { ru: 'Открыть досье', en: 'Open the dossier' },
+  closeApp: { ru: 'Закрыть приложение', en: 'Close the app' },
+
+  // звонок мамы
+  mom: { ru: 'Мама', en: 'Mum' },
+  incoming: { ru: 'входящий вызов', en: 'incoming call' },
+  accept: { ru: 'Ответить', en: 'Answer' },
+  decline: { ru: 'Отклонить', en: 'Decline' },
+  momMissed: { ru: 'Мама: «Перезвони!!! Это важно»', en: 'Mum: "Call me back!!! It’s important"' },
+  momLines: [
+    g({ ru: '«Верочка, ты поела? Голос какой-то уставший.»', en: '"Verochka, have you eaten? You sound tired."' }, { ru: '«Витенька, ты поел? Голос какой-то уставший.»', en: '"Vitenka, have you eaten? You sound tired."' }),
+    { ru: '«У тёти Светы сына оштрафовали. За картинку в интернете, представляешь? Десять лет назад выложил и забыл.»', en: '"Aunt Sveta’s son got fined. For a picture online, can you imagine? Posted it ten years ago and forgot."' },
+    g({ ru: '«Ты там ничего такого не пиши, ладно? Ты учительница, на тебя дети смотрят. Пообещай мне.»', en: '"Don’t write anything like that, all right? You’re a teacher, children look up to you. Promise me."' }, { ru: '«Ты там ничего такого не пиши, ладно? Ты учитель, на тебя дети смотрят. Пообещай мне.»', en: '"Don’t write anything like that, all right? You’re a teacher, children look up to you. Promise me."' }),
+  ] as (Gendered | L10n)[],
+  momOk: { ru: '«Хорошо, мам. Обещаю»', en: '"All right, Mum. I promise"' },
+  momNo: g({ ru: '«Мам, я сама разберусь»', en: '"Mum, I’ll handle it myself"' }, { ru: '«Мам, я сам разберусь»', en: '"Mum, I’ll handle it myself"' }),
 
   // S1-08 протокол
   protocolTitle: { ru: 'Протокол об административном правонарушении', en: 'Administrative offence report (protokol)' },

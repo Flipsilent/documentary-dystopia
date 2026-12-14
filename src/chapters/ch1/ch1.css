@@ -71,3 +71,19 @@
 .krug-sub { font: 600 13px system-ui, sans-serif !important; text-transform: uppercase !important; color: #8a8d94; margin: 8px 0 0 !important; }
 .krug-empty { border: 1px dashed #c9ccd3; border-radius: 14px; padding: 48px 16px; text-align: center; color: #8a8d94; }
 .krug-note { font-size: 13px; }
+
+/* Звонок мамы */
+.call { min-height: 600px; background: linear-gradient(180deg, #3b3f47, #1c1e22); color: #f1ede6; display: flex; flex-direction: column; align-items: center; padding: 48px 20px 28px; gap: 24px; filter: none; }
+.call__who { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.call__avatar { width: 84px; height: 84px; border-radius: 50%; background: #6a5a62; display: grid; place-items: center; font: 600 34px system-ui, sans-serif; }
+.call__who b { font: 600 26px system-ui, sans-serif; }
+.call__who small { opacity: 0.7; }
+.call__actions { margin-top: auto; display: flex; gap: 48px; }
+.call__btn { width: 72px; height: 72px; border-radius: 50%; border: 0; color: #fff; font: 600 12px system-ui, sans-serif; }
+.call__btn--no { background: #d64545; }
+.call__btn--yes { background: #35a853; animation: pulse 1.6s infinite; }
+.call__talk { width: 100%; display: flex; flex-direction: column; gap: 14px; cursor: pointer; }
+.call__talk p { margin: 0; font: 17px/1.45 system-ui, sans-serif; background: rgba(255,255,255,0.1); border-radius: 14px; padding: 14px; }
+.call__talk small { align-self: center; opacity: 0.6; }
+.call__choices { display: flex; flex-direction: column; gap: 8px; }
+.krug--hostile .call { filter: none; }
