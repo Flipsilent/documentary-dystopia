@@ -1,0 +1,151 @@
+[
+  {
+    "id": "p-am-b",
+    "display": "А. Б.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "учительница русского языка и литературы",
+      "en": "Russian language and literature teacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  },
+  {
+    "id": "p-el",
+    "display": "Е. Л.",
+    "name_display": "initials",
+    "profession": null,
+    "life_sphere": "lgbt"
+  },
+  {
+    "id": "p-eb",
+    "display": "Е. Б.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "учительница английского языка",
+      "en": "English teacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  },
+  {
+    "id": "p-ak",
+    "display": "А. К.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "учительница",
+      "en": "schoolteacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  },
+  {
+    "id": "p-msk-teacher",
+    "display": "учительница из Москвы",
+    "name_display": "anonymous",
+    "profession": {
+      "ru": "учительница",
+      "en": "schoolteacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  },
+  {
+    "id": "p-im",
+    "display": "И. М.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "фотограф и педагог",
+      "en": "photographer and teacher",
+      "pl": null
+    },
+    "life_sphere": "media"
+  },
+  {
+    "id": "p-iz",
+    "display": "И. З.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "преподаватель философии",
+      "en": "philosophy lecturer",
+      "pl": null
+    },
+    "life_sphere": "money"
+  },
+  {
+    "id": "p-ad",
+    "display": "А. Д.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "доцент факультета математики",
+      "en": "associate professor of mathematics",
+      "pl": null
+    },
+    "life_sphere": "money"
+  },
+  {
+    "id": "p-yakutsk",
+    "display": "жительница Якутска",
+    "name_display": "anonymous",
+    "profession": null,
+    "life_sphere": "money"
+  },
+  {
+    "id": "p-noize",
+    "display": "Noize MC (Иван Алексеев)",
+    "name_display": "public",
+    "profession": {
+      "ru": "музыкант",
+      "en": "musician",
+      "pl": null
+    },
+    "life_sphere": "media"
+  },
+  {
+    "id": "p-dolin",
+    "display": "Антон Долин",
+    "name_display": "public",
+    "profession": {
+      "ru": "кинокритик",
+      "en": "film critic",
+      "pl": null
+    },
+    "life_sphere": "media"
+  },
+  {
+    "id": "p-os",
+    "display": "О. С.",
+    "name_display": "initials",
+    "profession": null,
+    "life_sphere": "lgbt"
+  },
+  {
+    "id": "p-volgograd",
+    "display": "житель Волгограда, 20 лет",
+    "name_display": "anonymous",
+    "profession": null,
+    "life_sphere": "lgbt"
+  },
+  {
+    "id": "p-ig",
+    "display": "И. Г.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "учительница английского языка",
+      "en": "English teacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  },
+  {
+    "id": "p-nt",
+    "display": "Н. Т.",
+    "name_display": "initials",
+    "profession": {
+      "ru": "учительница русского языка и литературы",
+      "en": "Russian language and literature teacher",
+      "pl": null
+    },
+    "life_sphere": "education"
+  }
+]

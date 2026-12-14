@@ -1,0 +1,32 @@
+.phone {
+  width: 380px;
+  max-width: 100%;
+  height: 760px;
+  max-height: calc(100vh - 96px);
+  min-height: 560px;
+  border-radius: 40px;
+  padding: 12px;
+  background: #050506;
+  box-shadow: 0 0 0 1px #2b2c30, 0 30px 80px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+}
+.phone__status { display: flex; justify-content: space-between; font: 600 13px/1 system-ui, sans-serif; padding: 8px 18px 6px; color: #f1ede6; }
+.phone--light .phone__status { background: #fff; color: #111; border-radius: 28px 28px 0 0; }
+.phone__icons { letter-spacing: 2px; font-weight: 400; }
+.phone__screen { flex: 1; overflow: hidden auto; border-radius: 0 0 28px 28px; position: relative; }
+.phone--dark .phone__screen { border-radius: 28px; margin-top: -26px; }
+.phone--shake { animation: shake 0.3s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+.avatar { display: inline-block; border-radius: 50%; overflow: hidden; padding: 3px; flex: none; }
+.avatar svg { border-radius: 50%; display: block; }
+.avatar--none { padding: 0; }
+.avatar--grey { background: #5d6168; }
+.avatar--blue { background: #5b8fd9; }
+.avatar--green { background: #4f8a64; }
+.avatar--amber { background: #d29a3d; }
+/* Радуга стилизована: приглушённые полосы, а не флаг (см. риск КоАП 20.3 для самой игры). */
+.avatar--rainbow { background: conic-gradient(#b86b63, #c29a63, #bdb36d, #7fa37a, #6f8fa8, #8f78a0, #b86b63); }
+
+.old-photo { width: 100%; height: auto; display: block; filter: sepia(0.25) contrast(0.95); }

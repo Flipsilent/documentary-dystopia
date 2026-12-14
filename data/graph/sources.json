@@ -1,0 +1,275 @@
+[
+  {
+    "id": "src-kontur-koap",
+    "publisher": "Контур.Норматив",
+    "title": "КоАП РФ (ред. 04.08.2026)",
+    "url": "https://www.kontur-extern.ru/info/normativ/document/1/508863-kodeks-rossiyskoy-federatsii-ob-administrativnykh-pravonarusheniyakh",
+    "accessed": "2026-12-07",
+    "license": "официальный текст, ст. 1259 ГК РФ"
+  },
+  {
+    "id": "src-kontur-uk",
+    "publisher": "Контур.Норматив",
+    "title": "УК РФ (ред. 04.08.2026)",
+    "url": "https://www.kontur-extern.ru/info/normativ/document/1/507627-ugolovnyy-kodeks-rossiyskoy-federatsii",
+    "accessed": "2026-12-07",
+    "license": "официальный текст, ст. 1259 ГК РФ"
+  },
+  {
+    "id": "src-kontur-uk-330.1",
+    "publisher": "Контур.Норматив",
+    "title": "УК РФ ст. 330.1",
+    "url": "https://www.kontur-extern.ru/info/normativ/document/1/507627-ugolovnyy-kodeks-rossiyskoy-federatsii?pieceId=a330.1",
+    "accessed": "2026-12-07",
+    "license": "официальный текст"
+  },
+  {
+    "id": "src-consultant-20.3.3",
+    "publisher": "КонсультантПлюс",
+    "title": "КоАП РФ ст. 20.3.3",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_536797/921d61f629b31865b3a24b3049bec22b92f17224/",
+    "accessed": "2026-12-07",
+    "license": "официальный текст"
+  },
+  {
+    "id": "src-consultant-280.3",
+    "publisher": "КонсультантПлюс",
+    "title": "УК РФ ст. 280.3",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_540448/1aa9268e7d3bd57bcbd46a3016641c5af64b9c87/",
+    "accessed": "2026-12-07",
+    "license": "официальный текст"
+  },
+  {
+    "id": "src-bayev",
+    "publisher": "Inforrm (case law summary)",
+    "title": "Bayev and Others v. Russia: violation of Articles 10 and 14",
+    "url": "https://inforrm.org/2017/06/23/case-law-strasbourg-bayev-v-russia-legislation-banning-the-promotion-of-homosexuality-violates-articles-10-and-14-kirsten-sjovoll/",
+    "accessed": "2026-12-07",
+    "license": "цитирование",
+    "check": "TODO: заменить ссылкой на HUDOC"
+  },
+  {
+    "id": "src-ecodefence",
+    "publisher": "IRIS Merlin, Council of Europe",
+    "title": "Ecodefence and Others v. Russia, 14.06.2022",
+    "url": "https://merlin.obs.coe.int/article/9552",
+    "accessed": "2026-12-07",
+    "license": "цитирование"
+  },
+  {
+    "id": "src-coe-echr-exit",
+    "publisher": "Council of Europe",
+    "title": "Russia ceases to be a Party to the ECHR on 16 September 2022",
+    "url": "https://coe.int/en/web/portal/-/russia-ceases-to-be-a-party-to-the-european-convention-of-human-rights-on-16-september-2022",
+    "accessed": "2026-12-07",
+    "license": "цитирование"
+  },
+  {
+    "id": "src-un-turk-lgbt",
+    "publisher": "UN News",
+    "title": "UN rights chief denounces outlawing of 'the international LGBT movement'",
+    "url": "https://news.un.org/en/node/1144182",
+    "accessed": "2026-12-07",
+    "license": "цитирование"
+  },
+  {
+    "id": "src-tj-donations",
+    "publisher": "Т—Ж",
+    "title": "Иноагенты и благотворительность (17.04.2024)",
+    "url": "https://t-j.ru/foreign-agents-and-charity/",
+    "accessed": "2026-12-07",
+    "license": "цитирование"
+  },
+  {
+    "id": "src-novaya-tyneodin",
+    "publisher": "Новая газета Европа / ОВД-Инфо",
+    "title": "Преследование за пожертвования марафону «Ты не один» (17.11.2026)",
+    "url": "https://novayagazeta.eu/articles/2026/11/17/siloviki-nachali-presledovat-rossiian-za-pozhertvovaniia-marafonu-v-podderzhku-politzakliuchennykh-ty-ne-odin-v-2023-godu-news",
+    "accessed": "2026-12-07",
+    "license": "цитирование"
+  },
+  {
+    "id": "src-kommersant-2024-04",
+    "publisher": "Коммерсантъ (данные Судебного департамента)",
+    "title": "Дискредитация накопилась, 22.04.2024",
+    "url": "https://www.kommersant.ru/doc/6662934",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-verstka-2024",
+    "publisher": "Вёрстка (данные Судебного департамента)",
+    "title": "Госизмена, дезертирство и ЛГБТ: за что судили россиян в 2024",
+    "url": "https://verstka.media/gosizmena-dezertirstvo-i-lgbt-kak-i-za-chto-rossiyan-sudili-na-tretij-god-vojny",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-istories-2025-04",
+    "publisher": "Важные истории (данные Судебного департамента)",
+    "title": "Уклонистам от армии — штраф, ее критикам — срок, 17.04.2025",
+    "url": "https://storage.googleapis.com/istories/stories/2025/04/17/uklonistam-ot-armii-shtraf-yee-kritikam-srok/index.html",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-istories-2026-10",
+    "publisher": "Важные истории",
+    "title": "Суддеп опубликовал данные за 2025 год, но закрыл статистику по политическим делам, 02.10.2026",
+    "url": "https://istories.media/news/2026/10/02/suddep-spustya-polgoda-opublikoval-dannie-o-sudimosti-za-2025-god-no-zakril-statistiku-po-politicheskim-delam/",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-meduza-lgbt-2025",
+    "publisher": "Meduza (данные Судебного департамента)",
+    "title": "Число дел по статьям о «пропаганде ЛГБТ» выросло в 18 раз, 18.06.2025",
+    "url": "https://meduza.io/feature/2025/06/18/za-poslednie-10-let-kolichestvo-del-po-statyam-svyazannym-s-propagandoy-lgbt-vyroslo-v-18-raz",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-ovd-2024",
+    "publisher": "ОВД-Инфо",
+    "title": "Репрессии в России в 2024 году",
+    "url": "https://data.ovd.info/politicheskiye-repressii-v-rossii-v-2024-godu",
+    "accessed": "2026-12-07",
+    "license": "CC BY 3.0 (сайт ovd.info)"
+  },
+  {
+    "id": "src-comingout-2026-04",
+    "publisher": "ЛГБТК+ группа «Выход»",
+    "title": "Письмо о ситуации в РФ, апрель 2026",
+    "url": "https://comingoutspb.org/wp-content/uploads/2026/05/pismo-o-situaczii-v-rf-aprel-2026.docx.pdf",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-memopzk-q2-2026",
+    "publisher": "«Поддержка политзаключённых. Мемориал»",
+    "title": "Барометр репрессий, II квартал 2026",
+    "url": "https://memopzk.org/wp-content/uploads/2026/07/ru-barometr-repressij-q2-2026.pdf",
+    "accessed": "2026-12-07",
+    "license": "цитирование цифр"
+  },
+  {
+    "id": "src-zona-2024-07-02-savich",
+    "publisher": "Медиазона",
+    "title": "Жительницу Астрахани оштрафовали на 100 тысяч по протоколу об «ЛГБТ-пропаганде», 02.07.2024",
+    "url": "https://zona.media/news/2024/07/02/savich",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2023-05-24-dating",
+    "publisher": "Медиазона",
+    "title": "Жителя Волгограда оштрафовали по статье о «пропаганде ЛГБТ» за анкету на сайте знакомств, 24.05.2023",
+    "url": "https://zona.media/news/2023/05/24/dating",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-svoboda-tolerance-corner",
+    "publisher": "Радио Свобода",
+    "title": "В Нижегородской области учительницу оштрафовали за радужный флаг в уголке толерантности, 20.11.2024",
+    "url": "https://www.svoboda.org/a/v-nizhegorodskoy-oblasti-uchitelnitsu-oshtrafovali-za-raduzhnyy-flag-v-ugolke-tolerantnosti-v-shkolnom-kabinete/33209325.html",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2024-11-22-lgbt",
+    "publisher": "Медиазона",
+    "title": "Москвичку оштрафовали на 320 тысяч рублей за картинки с радужными флагами, 22.11.2024",
+    "url": "https://zona.media/news/2024/11/22/lgbt",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2022-05-17-bagaeva",
+    "publisher": "Медиазона",
+    "title": "Суд в Бурятии оштрафовал беременную учительницу за разговор о войне, 17.05.2022",
+    "url": "https://zona.media/news/2022/05/17/bagaeva",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2022-05-14-smolensk",
+    "publisher": "Медиазона",
+    "title": "Смоленскую учительницу оштрафовали из-за аватарки «Нет войне», 14.05.2022",
+    "url": "https://zona.media/news/2022/05/14/smolensk",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2026-07-21-school",
+    "publisher": "Медиазона",
+    "title": "Московского педагога оштрафовали по доносу матери ученицы, 22.07.2026",
+    "url": "https://zona.media/news/2026/07/21/school",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2023-12-22-myaskovskiy",
+    "publisher": "Медиазона",
+    "title": "Учителя из Нижнего Новгорода приговорили к штрафу 250 тысяч по делу о «дискредитации», 22.12.2023",
+    "url": "https://zona.media/news/2023/12/22/myaskovskiy",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2026-11-05-zaicev",
+    "publisher": "Медиазона",
+    "title": "Преподавателя философии из Петербурга приговорили к трём годам условно за донаты ФБК, 05.11.2026",
+    "url": "https://zona.media/news/2026/11/05/zaicev",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-novaya-2026-05-26-dymov",
+    "publisher": "Новая газета Европа",
+    "title": "Доцента ВШЭ приговорили к 3,5 годам колонии из-за пожертвований ФБК, 26.05.2026",
+    "url": "https://novayagazeta.eu/articles/2026/05/26/dotsenta-fakulteta-matematiki-vshe-prigovorili-k-35-godam-kolonii-iz-za-pozhertvovanii-fbk-news",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2025-11-25-yakutsk",
+    "publisher": "Медиазона",
+    "title": "Жительницу Якутска оштрафовали на 300 тысяч за донат ФБК в тысячу рублей, 25.11.2025",
+    "url": "https://zona.media/news/2025/11/25/yakutsk",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2023-06-01-noize",
+    "publisher": "Медиазона",
+    "title": "Noize MC оштрафовали на 30 тысяч из-за отсутствия маркировки «иноагента», 01.06.2023",
+    "url": "https://zona.media/news/2023/06/01/noize",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2026-04-22-dolin",
+    "publisher": "Медиазона",
+    "title": "Антона Долина заочно приговорили к 1 году за посты без плашки, 22.04.2026",
+    "url": "https://zona.media/news/2026/04/22/dolin",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-zona-2022-08-04-gen",
+    "publisher": "Медиазона",
+    "title": "Пензенскую учительницу приговорили к пяти годам условно по делу о «фейках», 04.08.2022",
+    "url": "https://zona.media/news/2022/08/04/irin_gen",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  },
+  {
+    "id": "src-meduza-2025-06-30-taranushenko",
+    "publisher": "Meduza",
+    "title": "Учительницу из Подмосковья заочно приговорили к семи годам, 30.06.2025",
+    "url": "https://meduza.io/news/2025/06/30/uchitelnitsu-iz-podmoskovya-kotoraya-rasskazala-shkolnikam-o-prestupleniyah-armii-rf-v-ukraine-zaochno-prigovorili-k-semi-godam",
+    "accessed": "2026-12-07",
+    "license": "факты и пересказ своими словами со ссылкой"
+  }
+]
